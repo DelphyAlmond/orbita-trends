@@ -1,0 +1,18 @@
+{
+  "profiles_total": 1,
+  "profiles_ready": 1,
+  "profiles_insufficient": 0,
+  "forecasts_total": 8,
+  "jobs_queued": 0,
+  "jobs_failed": 0,
+  "latest_ready_profile": {
+    "id": 1,
+    "user_id": 2,
+    "run_id": "7496a21d9add428885d592d6c56d6eea",
+    "stability": 0.3286,
+    "corpus_size": 54,
+    "topics_count": 8,
+    "explained_variance": 0.772,
+    "created_at": "2026-12-17T21:44:54.472319"
+  }
+}

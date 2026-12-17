@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1420" viewBox="0 0 1480 1420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><marker id="open" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#000" stroke-width="1.2"/></marker><marker id="tri" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff" stroke="#000" stroke-width="1.1"/></marker><marker id="dia" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,5 L5,0 L10,5 L5,10 z" fill="#fff" stroke="#000" stroke-width="1.1"/></marker><marker id="dot" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6"><circle cx="5" cy="5" r="4" fill="#000"/></marker></defs>
+<rect width="1480" height="1420" fill="#fff"/>
+<rect x="470.0" y="30.0" width="300.0" height="98.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="620.0" y="48.0" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" font-style="italic" text-anchor="middle" fill="#000">Пользователь</text>
+<line x1="470.0" y1="56.0" x2="770.0" y2="56.0" stroke="#000" stroke-width="0.9"/>
+<text x="476.0" y="70.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- id : long</text>
+<text x="476.0" y="84.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- логин : String</text>
+<text x="476.0" y="98.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- роль : Роль</text>
+<line x1="470.0" y1="106.0" x2="770.0" y2="106.0" stroke="#000" stroke-width="0.9"/>
+<text x="476.0" y="120.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ профильАктивности() : Активность[]</text>
+<rect x="40.0" y="210.0" width="300.0" height="70.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="190.0" y="228.0" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">Читатель</text>
+<line x1="40.0" y1="236.0" x2="340.0" y2="236.0" stroke="#000" stroke-width="0.9"/>
+<text x="46.0" y="250.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- интересы : Тема[]</text>
+<line x1="40.0" y1="258.0" x2="340.0" y2="258.0" stroke="#000" stroke-width="0.9"/>
+<text x="46.0" y="272.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ запроситьПортрет()</text>
+<rect x="900.0" y="210.0" width="300.0" height="70.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="1050.0" y="228.0" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">Администратор</text>
+<line x1="900.0" y1="236.0" x2="1200.0" y2="236.0" stroke="#000" stroke-width="0.9"/>
+<text x="906.0" y="250.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- уровеньДоступа : int</text>
+<line x1="900.0" y1="258.0" x2="1200.0" y2="258.0" stroke="#000" stroke-width="0.9"/>
+<text x="906.0" y="272.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ настроитьМодель()</text>
+<rect x="470.0" y="210.0" width="300.0" height="112.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="620.0" y="228.0" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">Публикация</text>
+<line x1="470.0" y1="236.0" x2="770.0" y2="236.0" stroke="#000" stroke-width="0.9"/>
+<text x="476.0" y="250.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- id : long</text>
+<text x="476.0" y="264.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- заголовок : String</text>
+<text x="476.0" y="278.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- текст : String</text>
+<text x="476.0" y="292.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- датаПубликации : DateTime</text>
+<line x1="470.0" y1="300.0" x2="770.0" y2="300.0" stroke="#000" stroke-width="0.9"/>
+<text x="476.0" y="314.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ получитьТекст() : String</text>
+<rect x="40.0" y="400.0" width="300.0" height="98.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="190.0" y="418.0" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">СобытиеАктивности</text>
+<line x1="40.0" y1="426.0" x2="340.0" y2="426.0" stroke="#000" stroke-width="0.9"/>
+<text x="46.0" y="440.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- id : long</text>
+<text x="46.0" y="454.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- тип : ТипСобытия</text>
+<text x="46.0" y="468.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- меткаВремени : DateTime</text>
+<line x1="40.0" y1="476.0" x2="340.0" y2="476.0" stroke="#000" stroke-width="0.9"/>
+<text x="46.0" y="490.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ относитсяКПубликации() : bool</text>
+<rect x="470.0" y="400.0" width="300.0" height="98.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="620.0" y="418.0" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">ОбработчикТекста</text>
+<line x1="470.0" y1="426.0" x2="770.0" y2="426.0" stroke="#000" stroke-width="0.9"/>
+<text x="476.0" y="440.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- стопСлова : String[]</text>
+<line x1="470.0" y1="448.0" x2="770.0" y2="448.0" stroke="#000" stroke-width="0.9"/>
+<text x="476.0" y="462.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ удалитьРазметку(текст : String)</text>
+<text x="476.0" y="476.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ лемматизировать(текст : String)</text>
+<text x="476.0" y="490.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ сформироватьКорпус()</text>
+<rect x="900.0" y="400.0" width="300.0" height="98.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="1050.0" y="418.0" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">КорпусПользователя</text>
+<line x1="900.0" y1="426.0" x2="1200.0" y2="426.0" stroke="#000" stroke-width="0.9"/>
+<text x="906.0" y="440.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- id : long</text>
+<text x="906.0" y="454.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- период : [начало; конец]</text>
+<text x="906.0" y="468.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- объём : int</text>
+<line x1="900.0" y1="476.0" x2="1200.0" y2="476.0" stroke="#000" stroke-width="0.9"/>
+<text x="906.0" y="490.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ документы() : Публикация[]</text>
+<rect x="900.0" y="620.0" width="300.0" height="98.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="1050.0" y="638.0" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">ТематическийКластер</text>
+<line x1="900.0" y1="646.0" x2="1200.0" y2="646.0" stroke="#000" stroke-width="0.9"/>
+<text x="906.0" y="660.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- id : long</text>
+<text x="906.0" y="674.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- ключевыеСлова : String[]</text>
+<text x="906.0" y="688.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- объём : int</text>
+<line x1="900.0" y1="696.0" x2="1200.0" y2="696.0" stroke="#000" stroke-width="0.9"/>
+<text x="906.0" y="710.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ частотыПоИнтервалам()</text>
+<rect x="470.0" y="620.0" width="300.0" height="98.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="620.0" y="638.0" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">ВременнойРядИнтереса</text>
+<line x1="470.0" y1="646.0" x2="770.0" y2="646.0" stroke="#000" stroke-width="0.9"/>
+<text x="476.0" y="660.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- тема : ТематическийКластер</text>
+<text x="476.0" y="674.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- интервалы : Date[]</text>
+<text x="476.0" y="688.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- значения : double[]</text>
+<line x1="470.0" y1="696.0" x2="770.0" y2="696.0" stroke="#000" stroke-width="0.9"/>
+<text x="476.0" y="710.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ нормализовать()</text>
+<rect x="40.0" y="620.0" width="300.0" height="126.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="190.0" y="638.0" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">ФакторнаяМодель</text>
+<line x1="40.0" y1="646.0" x2="340.0" y2="646.0" stroke="#000" stroke-width="0.9"/>
+<text x="46.0" y="660.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- методИзвлечения : String</text>
+<text x="46.0" y="674.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- числоФакторов : int</text>
+<text x="46.0" y="688.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- вращение : String</text>
+<text x="46.0" y="702.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- коэффициентДиверсификации : double</text>
+<line x1="40.0" y1="710.0" x2="340.0" y2="710.0" stroke="#000" stroke-width="0.9"/>
+<text x="46.0" y="724.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ обучить(матрица : double[][])</text>
+<text x="46.0" y="738.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ весаТем() : double[]</text>
+<rect x="40.0" y="830.0" width="300.0" height="98.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="190.0" y="848.0" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">Фактор</text>
+<line x1="40.0" y1="856.0" x2="340.0" y2="856.0" stroke="#000" stroke-width="0.9"/>
+<text x="46.0" y="870.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- код : String</text>
+<text x="46.0" y="884.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- дисперсия : double</text>
+<text x="46.0" y="898.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- интерпретация : String</text>
+<line x1="40.0" y1="906.0" x2="340.0" y2="906.0" stroke="#000" stroke-width="0.9"/>
+<text x="46.0" y="920.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ вклад() : double</text>
+<rect x="470.0" y="830.0" width="300.0" height="84.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="620.0" y="848.0" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">ЛингвистическаяПеременная</text>
+<line x1="470.0" y1="856.0" x2="770.0" y2="856.0" stroke="#000" stroke-width="0.9"/>
+<text x="476.0" y="870.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- имя : String</text>
+<text x="476.0" y="884.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- диапазон : [min; max]</text>
+<line x1="470.0" y1="892.0" x2="770.0" y2="892.0" stroke="#000" stroke-width="0.9"/>
+<text x="476.0" y="906.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ фаззифицировать(x : double)</text>
+<rect x="900.0" y="830.0" width="300.0" height="98.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="1050.0" y="848.0" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">Терм</text>
+<line x1="900.0" y1="856.0" x2="1200.0" y2="856.0" stroke="#000" stroke-width="0.9"/>
+<text x="906.0" y="870.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- имя : String</text>
+<text x="906.0" y="884.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- типФП : ТипФП</text>
+<text x="906.0" y="898.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- параметрыФП : double[]</text>
+<line x1="900.0" y1="906.0" x2="1200.0" y2="906.0" stroke="#000" stroke-width="0.9"/>
+<text x="906.0" y="920.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ степеньПринадлежности(x : double)</text>
+<rect x="40.0" y="1010.0" width="300.0" height="98.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="190.0" y="1028.0" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">БазаПравил</text>
+<line x1="40.0" y1="1036.0" x2="340.0" y2="1036.0" stroke="#000" stroke-width="0.9"/>
+<text x="46.0" y="1050.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- id : long</text>
+<text x="46.0" y="1064.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- версия : int</text>
+<text x="46.0" y="1078.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- активна : boolean</text>
+<line x1="40.0" y1="1086.0" x2="340.0" y2="1086.0" stroke="#000" stroke-width="0.9"/>
+<text x="46.0" y="1100.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ добавитьПравило()</text>
+<rect x="470.0" y="1010.0" width="300.0" height="98.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="620.0" y="1028.0" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">Правило</text>
+<line x1="470.0" y1="1036.0" x2="770.0" y2="1036.0" stroke="#000" stroke-width="0.9"/>
+<text x="476.0" y="1050.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- антецедент : Условие[]</text>
+<text x="476.0" y="1064.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- консеквент : Терм</text>
+<text x="476.0" y="1078.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- вес : double</text>
+<line x1="470.0" y1="1086.0" x2="770.0" y2="1086.0" stroke="#000" stroke-width="0.9"/>
+<text x="476.0" y="1100.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ применить(входы : double[]) : double</text>
+<rect x="900.0" y="1010.0" width="300.0" height="84.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="1050.0" y="1028.0" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">МеханизмВывода</text>
+<line x1="900.0" y1="1036.0" x2="1200.0" y2="1036.0" stroke="#000" stroke-width="0.9"/>
+<text x="906.0" y="1050.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- метод : String</text>
+<text x="906.0" y="1064.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- дефаззификация : String</text>
+<line x1="900.0" y1="1072.0" x2="1200.0" y2="1072.0" stroke="#000" stroke-width="0.9"/>
+<text x="906.0" y="1086.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ вывести(входы : double[]) : ПрогнозТренда</text>
+<rect x="900.0" y="1180.0" width="300.0" height="112.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="1050.0" y="1198.0" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">ПрогнозТренда</text>
+<line x1="900.0" y1="1206.0" x2="1200.0" y2="1206.0" stroke="#000" stroke-width="0.9"/>
+<text x="906.0" y="1220.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- тема : ТематическийКластер</text>
+<text x="906.0" y="1234.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- горизонт : int</text>
+<text x="906.0" y="1248.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- значение : double</text>
+<text x="906.0" y="1262.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- уверенность : double</text>
+<line x1="900.0" y1="1270.0" x2="1200.0" y2="1270.0" stroke="#000" stroke-width="0.9"/>
+<text x="906.0" y="1284.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ включитьВПортрет()</text>
+<rect x="470.0" y="1180.0" width="300.0" height="112.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="620.0" y="1198.0" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">ПортретИнтересов</text>
+<line x1="470.0" y1="1206.0" x2="770.0" y2="1206.0" stroke="#000" stroke-width="0.9"/>
+<text x="476.0" y="1220.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- пользователь : Читатель</text>
+<text x="476.0" y="1234.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- период : [начало; конец]</text>
+<text x="476.0" y="1248.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">- устойчивость : double</text>
+<line x1="470.0" y1="1256.0" x2="770.0" y2="1256.0" stroke="#000" stroke-width="0.9"/>
+<text x="476.0" y="1270.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ темыПоВесу()</text>
+<text x="476.0" y="1284.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">+ сформироватьОтчёт()</text>
+<line x1="280.7" y1="210.0" x2="493.1" y2="128.0" stroke="#000" stroke-width="1.1" marker-end="url(#tri)"/>
+<rect x="383.9" y="155.3" width="6.0" height="10.1" fill="#fff"/>
+<text x="386.9" y="163.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000"></text>
+<rect x="288.7" y="194.3" width="6.0" height="10.1" fill="#fff"/>
+<text x="288.7" y="202.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000"></text>
+<rect x="501.1" y="136.3" width="6.0" height="10.1" fill="#fff"/>
+<text x="501.1" y="144.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000"></text>
+<line x1="959.3" y1="210.0" x2="746.9" y2="128.0" stroke="#000" stroke-width="1.1" marker-end="url(#tri)"/>
+<rect x="850.1" y="155.3" width="6.0" height="10.1" fill="#fff"/>
+<text x="853.1" y="163.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000"></text>
+<rect x="967.3" y="194.3" width="6.0" height="10.1" fill="#fff"/>
+<text x="967.3" y="202.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000"></text>
+<rect x="754.9" y="136.3" width="6.0" height="10.1" fill="#fff"/>
+<text x="754.9" y="144.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000"></text>
+<line x1="190.0" y1="280.0" x2="190.0" y2="400.0" stroke="#000" stroke-width="1.1"/>
+<rect x="166.5" y="326.3" width="46.9" height="10.1" fill="#fff"/>
+<text x="190.0" y="334.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">порождает</text>
+<rect x="198.0" y="288.3" width="10.5" height="10.1" fill="#fff"/>
+<text x="198.0" y="296.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">1</text>
+<rect x="198.0" y="384.3" width="24.2" height="10.1" fill="#fff"/>
+<text x="198.0" y="392.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">0..*</text>
+<line x1="305.1" y1="400.0" x2="488.4" y2="322.0" stroke="#000" stroke-width="1.1"/>
+<rect x="368.8" y="347.3" width="56.0" height="10.1" fill="#fff"/>
+<text x="396.8" y="355.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">относится к</text>
+<rect x="313.1" y="384.3" width="24.2" height="10.1" fill="#fff"/>
+<text x="313.1" y="392.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">0..*</text>
+<rect x="496.4" y="330.3" width="10.5" height="10.1" fill="#fff"/>
+<text x="496.4" y="338.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">1</text>
+<line x1="620.0" y1="322.0" x2="620.0" y2="400.0" stroke="#000" stroke-width="1.1"/>
+<rect x="585.2" y="347.3" width="69.6" height="10.1" fill="#fff"/>
+<text x="620.0" y="355.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">обрабатывается</text>
+<rect x="628.0" y="330.3" width="24.2" height="10.1" fill="#fff"/>
+<text x="628.0" y="338.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">0..*</text>
+<rect x="628.0" y="384.3" width="10.5" height="10.1" fill="#fff"/>
+<text x="628.0" y="392.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">1</text>
+<line x1="770.0" y1="449.0" x2="900.0" y2="449.0" stroke="#000" stroke-width="1.1"/>
+<rect x="811.5" y="413.3" width="46.9" height="10.1" fill="#fff"/>
+<text x="835.0" y="421.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">формирует</text>
+<rect x="786.0" y="431.3" width="10.5" height="10.1" fill="#fff"/>
+<text x="786.0" y="439.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">1</text>
+<rect x="873.5" y="431.3" width="10.5" height="10.1" fill="#fff"/>
+<text x="884.0" y="439.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="end" fill="#000">1</text>
+<line x1="1050.0" y1="498.0" x2="1050.0" y2="620.0" stroke="#000" stroke-width="1.1"/>
+<rect x="1015.2" y="545.3" width="69.6" height="10.1" fill="#fff"/>
+<text x="1050.0" y="553.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">кластеризуется</text>
+<rect x="1058.0" y="506.3" width="10.5" height="10.1" fill="#fff"/>
+<text x="1058.0" y="514.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">1</text>
+<rect x="1058.0" y="604.3" width="24.2" height="10.1" fill="#fff"/>
+<text x="1058.0" y="612.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">1..*</text>
+<line x1="900.0" y1="669.0" x2="770.0" y2="669.0" stroke="#000" stroke-width="1.1"/>
+<rect x="811.5" y="633.3" width="46.9" height="10.1" fill="#fff"/>
+<text x="835.0" y="641.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">порождает</text>
+<rect x="873.5" y="651.3" width="10.5" height="10.1" fill="#fff"/>
+<text x="884.0" y="659.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="end" fill="#000">1</text>
+<rect x="786.0" y="651.3" width="24.2" height="10.1" fill="#fff"/>
+<text x="786.0" y="659.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">1..*</text>
+<line x1="470.0" y1="673.9" x2="340.0" y2="678.1" stroke="#000" stroke-width="1.1"/>
+<rect x="386.1" y="638.1" width="37.8" height="10.1" fill="#fff"/>
+<text x="405.0" y="645.9" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">обучает</text>
+<rect x="429.8" y="656.1" width="24.2" height="10.1" fill="#fff"/>
+<text x="454.0" y="663.9" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="end" fill="#000">1..*</text>
+<rect x="356.0" y="660.4" width="10.5" height="10.1" fill="#fff"/>
+<text x="356.0" y="668.1" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">1</text>
+<line x1="190.0" y1="746.0" x2="190.0" y2="830.0" stroke="#000" stroke-width="1.1"/>
+<rect x="168.8" y="774.3" width="42.4" height="10.1" fill="#fff"/>
+<text x="190.0" y="782.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">содержит</text>
+<rect x="198.0" y="754.3" width="10.5" height="10.1" fill="#fff"/>
+<text x="198.0" y="762.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">1</text>
+<rect x="198.0" y="814.3" width="24.2" height="10.1" fill="#fff"/>
+<text x="198.0" y="822.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">1..*</text>
+<line x1="340.0" y1="876.6" x2="470.0" y2="874.4" stroke="#000" stroke-width="1.1"/>
+<rect x="365.6" y="840.8" width="78.7" height="10.1" fill="#fff"/>
+<text x="405.0" y="848.6" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">интерпретируется</text>
+<rect x="356.0" y="858.8" width="10.5" height="10.1" fill="#fff"/>
+<text x="356.0" y="866.6" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">1</text>
+<rect x="429.8" y="856.7" width="24.2" height="10.1" fill="#fff"/>
+<text x="454.0" y="864.4" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="end" fill="#000">1..*</text>
+<line x1="770.0" y1="874.4" x2="900.0" y2="876.6" stroke="#000" stroke-width="1.1"/>
+<rect x="813.8" y="838.7" width="42.4" height="10.1" fill="#fff"/>
+<text x="835.0" y="846.4" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">содержит</text>
+<rect x="786.0" y="856.7" width="10.5" height="10.1" fill="#fff"/>
+<text x="786.0" y="864.4" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">1</text>
+<rect x="859.8" y="858.8" width="24.2" height="10.1" fill="#fff"/>
+<text x="884.0" y="866.6" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="end" fill="#000">1..*</text>
+<line x1="340.0" y1="1059.0" x2="470.0" y2="1059.0" stroke="#000" stroke-width="1.1"/>
+<rect x="383.8" y="1023.3" width="42.4" height="10.1" fill="#fff"/>
+<text x="405.0" y="1031.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">содержит</text>
+<rect x="356.0" y="1041.3" width="10.5" height="10.1" fill="#fff"/>
+<text x="356.0" y="1049.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">1</text>
+<rect x="429.8" y="1041.3" width="24.2" height="10.1" fill="#fff"/>
+<text x="454.0" y="1049.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="end" fill="#000">1..*</text>
+<line x1="770.0" y1="1056.6" x2="900.0" y2="1054.4" stroke="#000" stroke-width="1.1"/>
+<rect x="818.4" y="1020.8" width="33.3" height="10.1" fill="#fff"/>
+<text x="835.0" y="1028.6" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">задаёт</text>
+<rect x="786.0" y="1038.8" width="24.2" height="10.1" fill="#fff"/>
+<text x="786.0" y="1046.6" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">0..*</text>
+<rect x="873.5" y="1036.7" width="10.5" height="10.1" fill="#fff"/>
+<text x="884.0" y="1044.4" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="end" fill="#000">1</text>
+<line x1="1050.0" y1="1094.0" x2="1050.0" y2="1180.0" stroke="#000" stroke-width="1.1"/>
+<rect x="1026.5" y="1123.3" width="46.9" height="10.1" fill="#fff"/>
+<text x="1050.0" y="1131.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">формирует</text>
+<rect x="1058.0" y="1102.3" width="10.5" height="10.1" fill="#fff"/>
+<text x="1058.0" y="1110.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">1</text>
+<rect x="1058.0" y="1164.3" width="24.2" height="10.1" fill="#fff"/>
+<text x="1058.0" y="1172.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">0..*</text>
+<line x1="900.0" y1="1236.0" x2="770.0" y2="1236.0" stroke="#000" stroke-width="1.1"/>
+<rect x="809.3" y="1200.3" width="51.5" height="10.1" fill="#fff"/>
+<text x="835.0" y="1208.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">составляет</text>
+<rect x="859.8" y="1218.3" width="24.2" height="10.1" fill="#fff"/>
+<text x="884.0" y="1226.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="end" fill="#000">1..*</text>
+<rect x="786.0" y="1218.3" width="10.5" height="10.1" fill="#fff"/>
+<text x="786.0" y="1226.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">1</text>
+</svg>

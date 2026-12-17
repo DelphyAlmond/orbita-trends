@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Orbita Trends — портрет интересов пользователя {{ payload.user_id }}</title>
+  <style>
+    body { font-family: "Segoe UI", Arial, sans-serif; margin: 32px auto; max-width: 980px; color: #1a1a25; line-height: 1.45; }
+    h1 { color: #131ad3; margin-bottom: 4px; }
+    h2 { color: #131ad3; margin-top: 28px; border-bottom: 1px solid #dde0ff; padding-bottom: 4px; }
+    .meta { color: #555; font-size: 14px; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 14px; }
+    th { background: #131ad3; color: #deff5b; text-align: left; padding: 8px; }
+    td { border: 1px solid #d5d8ee; padding: 7px 8px; vertical-align: top; }
+    tr:nth-child(even) td { background: #f7f8ff; }
+    .bar { height: 7px; background: #5b68ff; border-radius: 4px; display: inline-block; vertical-align: middle; margin-right: 6px; }
+    .note { background: #f2f5ff; border-left: 4px solid #5b68ff; padding: 10px 14px; font-size: 13px; }
+    .pill { display: inline-block; padding: 1px 8px; border-radius: 999px; background: #deff5b; color: #131ad3; font-size: 12px; font-weight: 600; }
+    footer { margin-top: 36px; color: #777; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h1>Портрет интересов Orbita Trends</h1>
+  <p class="meta">
+    Пользователь <b>{{ payload.user_id }}</b> · период
+    {{ period.get('from', '')[:10] }} — {{ period.get('to', '')[:10] }} ·
+    публикаций в корпусе: <b>{{ corpus.get('size') }}</b> ·
+    устойчивость профиля: <b>{{ payload.stability }}</b>
+  </p>
+  <p class="note">
+    Метод: {{ model.get('method') }}, факторов: {{ model.get('n_factors') }}, вращение {{ model.get('rotation') }},
+    горизонт {{ model.get('horizon') }} интервал(ов), объяснённая дисперсия {{ metrics.explained_variance if metrics is defined else model.get('explained_variance') }}.
+    Расчёт: {{ payload.run_id }}.
+  </p>
+
+  <h2>1. Темы и прогноз изменения интереса</h2>
+  <table>
+    <tr><th>Тема</th><th>Вес</th><th>Тренд</th><th>Уверенность</th><th>Устойчивость</th><th>Направление</th><th>Изменение, %</th></tr>
+    {% for t in topics %}
+    <tr>
+      <td>{{ t.name }}<br><small>{{ t.keywords | join(', ') }}</small></td>
+      <td><span class="bar" style="width: {{ (t.weight / max_weight * 70) | round(0) }}px"></span>{{ '%.3f'|format(t.weight) }}</td>
+      <td>{{ '%.1f'|format(t.trend_score) }}</td>
+      <td>{{ '%.2f'|format(t.confidence) }}</td>
+      <td>{{ '%.2f'|format(t.stability) }}</td>
+      <td>{{ direction_labels.get(t.direction, t.direction) }}</td>
+      <td>{{ '%+.1f'|format(t.projected_change_pct) }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+
+  <h2>2. Факторная модель</h2>
+  <table>
+    <tr><th>Фактор</th><th>Доля дисперсии</th><th>Тренд</th><th>Динамика</th><th>Устойчивость</th><th>Интерпретация</th></tr>
+    {% for f in factors %}
+    <tr>
+      <td>{{ f.code }}</td><td>{{ '%.3f'|format(f.variance_share) }}</td>
+      <td>{{ '%.1f'|format(f.trend_score) }}</td><td>{{ '%+.2f'|format(f.dynamics) }}</td>
+      <td>{{ '%.2f'|format(f.stability) }}</td><td>{{ f.interpretation }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+
+  <h2>3. Рекомендации платформе блога</h2>
+  <ul>
+    {% for item in (recommendations.get('topics') or [])[:8] %}
+    <li>Тема «{{ item.name }}» — вес {{ '%.3f'|format(item.weight) }}</li>
+    {% endfor %}
+  </ul>
+  {% if recommendations.get('posts') %}
+  <p>Непрочитанные публикации, соответствующие интересам:</p>
+  <ul>
+    {% for p in recommendations.posts[:8] %}
+    <li>#{{ p.post_id }} {{ p.title }} — релевантность {{ '%.3f'|format(p.score) }}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+  <h2>4. Методика</h2>
+  <p class="note">
+    Очистка markdown/HTML, токенизация и лемматизация (pymorphy3) → персональный корпус → TF-IDF + KMeans
+    (не менее трёх публикаций на тему) → ряды интереса по интервалам → факторный анализ (PCA/PAF + Varimax) →
+    лингвистические переменные и продукционные правила с весами → алгоритм Мамдани и центр тяжести →
+    ранжирование тем с коэффициентом диверсификации.
+  </p>
+  <footer>Отчёт сформирован автоматически сервисом Orbita Trends.</footer>
+</body>
+</html>

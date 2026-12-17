@@ -1,0 +1,206 @@
+{
+  "status": "ready",
+  "sufficient": true,
+  "user_id": 2,
+  "run_id": "7496a21d9add428885d592d6c56d6eea",
+  "period": {
+    "from": "2026-10-05T08:13:00",
+    "to": "2026-12-12T20:00:00",
+    "interval_step": "week",
+    "intervals": [
+      "2026-10-05",
+      "2026-10-12",
+      "2026-10-19",
+      "2026-10-26",
+      "2026-11-02",
+      "2026-11-09",
+      "2026-11-16",
+      "2026-11-23",
+      "2026-11-30",
+      "2026-12-07"
+    ]
+  },
+  "topics": [
+    {
+      "topic_id": 8,
+      "name": "Животные: животное, парк, кот",
+      "keywords": [
+        "животное",
+        "парк",
+        "кот",
+        "птица",
+        "двор"
+      ],
+      "weight": 0.2079,
+      "stability": 0.3478,
+      "trend_score": 71.61,
+      "confidence": 0.8499,
+      "direction": "up",
+      "projected_change_pct": 134.02
+    },
+    {
+      "topic_id": 3,
+      "name": "Книги: книга, рассказ, автор",
+      "keywords": [
+        "книга",
+        "рассказ",
+        "автор",
+        "библиотека",
+        "чтение"
+      ],
+      "weight": 0.1829,
+      "stability": 0.2239,
+      "trend_score": 62.57,
+      "confidence": 0.7854,
+      "direction": "down",
+      "projected_change_pct": -42.66
+    },
+    {
+      "topic_id": 5,
+      "name": "Технологии: технология, нейросеть, сервер",
+      "keywords": [
+        "технология",
+        "нейросеть",
+        "сервер",
+        "код",
+        "алгоритм"
+      ],
+      "weight": 0.1482,
+      "stability": 0.6626,
+      "trend_score": 49.15,
+      "confidence": 0.7321,
+      "direction": "up",
+      "projected_change_pct": 110.82
+    },
+    {
+      "topic_id": 1,
+      "name": "Образование: образование, экзамен, курс",
+      "keywords": [
+        "образование",
+        "экзамен",
+        "курс",
+        "учёба",
+        "знание"
+      ],
+      "weight": 0.1265,
+      "stability": 0.0279,
+      "trend_score": 39.96,
+      "confidence": 0.5701,
+      "direction": "up",
+      "projected_change_pct": 13.66
+    },
+    {
+      "topic_id": 6,
+      "name": "Кино: кино, фильм, кадр",
+      "keywords": [
+        "кино",
+        "фильм",
+        "кадр",
+        "монтаж",
+        "сценарий"
+      ],
+      "weight": 0.0948,
+      "stability": 0.446,
+      "trend_score": 21.98,
+      "confidence": 0.5203,
+      "direction": "up",
+      "projected_change_pct": 92.43
+    },
+    {
+      "topic_id": 4,
+      "name": "Здоровье: здоровье, сон, восстановление",
+      "keywords": [
+        "здоровье",
+        "сон",
+        "восстановление",
+        "ритм",
+        "движение"
+      ],
+      "weight": 0.0897,
+      "stability": 0.1767,
+      "trend_score": 28.52,
+      "confidence": 0.6208,
+      "direction": "down",
+      "projected_change_pct": -39.35
+    },
+    {
+      "topic_id": 2,
+      "name": "Путешествия: путешествие, маршрут, поезд",
+      "keywords": [
+        "путешествие",
+        "маршрут",
+        "поезд",
+        "остров",
+        "город"
+      ],
+      "weight": 0.0777,
+      "stability": 0.6474,
+      "trend_score": 25.53,
+      "confidence": 0.5846,
+      "direction": "down",
+      "projected_change_pct": -84.08
+    },
+    {
+      "topic_id": 7,
+      "name": "Лайфстайл: лайфстайл, уют, порядок",
+      "keywords": [
+        "лайфстайл",
+        "уют",
+        "порядок",
+        "свет",
+        "привычка"
+      ],
+      "weight": 0.0723,
+      "stability": 0.0716,
+      "trend_score": 23.77,
+      "confidence": 0.4396,
+      "direction": "up",
+      "projected_change_pct": 45.88
+    }
+  ],
+  "recommendations": {
+    "topics": [
+      {
+        "topic_id": 8,
+        "name": "Животные: животное, парк, кот",
+        "weight": 0.2079
+      },
+      {
+        "topic_id": 3,
+        "name": "Книги: книга, рассказ, автор",
+        "weight": 0.1829
+      },
+      {
+        "topic_id": 5,
+        "name": "Технологии: технология, нейросеть, сервер",
+        "weight": 0.1482
+      },
+      {
+        "topic_id": 1,
+        "name": "Образование: образование, экзамен, курс",
+        "weight": 0.1265
+      },
+      {
+        "topic_id": 6,
+        "name": "Кино: кино, фильм, кадр",
+        "weight": 0.0948
+      },
+      {
+        "topic_id": 4,
+        "name": "Здоровье: здоровье, сон, восстановление",
+        "weight": 0.0897
+      },
+      {
+        "topic_id": 2,
+        "name": "Путешествия: путешествие, маршрут, поезд",
+        "weight": 0.0777
+      },
+      {
+        "topic_id": 7,
+        "name": "Лайфстайл: лайфстайл, уют, порядок",
+        "weight": 0.0723
+      }
+    ],
+    "posts": []
+  }
+}

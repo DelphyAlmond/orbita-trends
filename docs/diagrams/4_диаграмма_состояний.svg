@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><marker id="open" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#000" stroke-width="1.2"/></marker><marker id="tri" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff" stroke="#000" stroke-width="1.1"/></marker><marker id="dia" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,5 L5,0 L10,5 L5,10 z" fill="#fff" stroke="#000" stroke-width="1.1"/></marker><marker id="dot" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6"><circle cx="5" cy="5" r="4" fill="#000"/></marker></defs>
+<rect width="1400" height="980" fill="#fff"/>
+<rect x="250.0" y="60.0" width="230.0" height="70.0" rx="12" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="365.0" y="98.6" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" text-anchor="middle" fill="#000">Активность получена</text>
+<rect x="250.0" y="190.0" width="230.0" height="70.0" rx="12" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="365.0" y="228.6" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" text-anchor="middle" fill="#000">Корпус сформирован</text>
+<rect x="250.0" y="320.0" width="230.0" height="70.0" rx="12" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="365.0" y="358.6" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" text-anchor="middle" fill="#000">Темы выделены</text>
+<rect x="250.0" y="450.0" width="230.0" height="70.0" rx="12" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="365.0" y="488.6" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" text-anchor="middle" fill="#000">Модель обучена</text>
+<rect x="250.0" y="580.0" width="230.0" height="70.0" rx="12" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="365.0" y="618.6" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" text-anchor="middle" fill="#000">Термы настроены</text>
+<rect x="250.0" y="710.0" width="230.0" height="70.0" rx="12" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="365.0" y="748.6" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" text-anchor="middle" fill="#000">Прогноз рассчитан</text>
+<rect x="640.0" y="710.0" width="230.0" height="70.0" rx="12" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="755.0" y="748.6" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" text-anchor="middle" fill="#000">Портрет сформирован</text>
+<rect x="640.0" y="840.0" width="230.0" height="70.0" rx="12" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="755.0" y="878.6" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" text-anchor="middle" fill="#000">Опубликован</text>
+<rect x="1000.0" y="840.0" width="230.0" height="70.0" rx="12" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="1115.0" y="878.6" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" text-anchor="middle" fill="#000">Архив</text>
+<circle cx="365" cy="28" r="9" fill="#000"/>
+<line x1="365.0" y1="37.0" x2="365.0" y2="59.0" stroke="#000" stroke-width="1.1" marker-end="url(#arr)"/>
+<line x1="365.0" y1="130.0" x2="365.0" y2="190.0" stroke="#000" stroke-width="1.1" marker-end="url(#arr)"/>
+<rect x="373.0" y="143.8" width="159.5" height="10.6" fill="#fff"/>
+<text x="373.0" y="152.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9.5" text-anchor="start" fill="#000">события чтения и лайка загружены</text>
+<line x1="365.0" y1="260.0" x2="365.0" y2="320.0" stroke="#000" stroke-width="1.1" marker-end="url(#arr)"/>
+<rect x="373.0" y="273.8" width="149.9" height="10.6" fill="#fff"/>
+<text x="373.0" y="282.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9.5" text-anchor="start" fill="#000">текст очищен, кластеры найдены</text>
+<line x1="365.0" y1="390.0" x2="365.0" y2="450.0" stroke="#000" stroke-width="1.1" marker-end="url(#arr)"/>
+<rect x="373.0" y="403.8" width="116.3" height="10.6" fill="#fff"/>
+<text x="373.0" y="412.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9.5" text-anchor="start" fill="#000">ряды интереса построены</text>
+<line x1="365.0" y1="520.0" x2="365.0" y2="580.0" stroke="#000" stroke-width="1.1" marker-end="url(#arr)"/>
+<rect x="373.0" y="533.8" width="140.3" height="10.6" fill="#fff"/>
+<text x="373.0" y="542.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9.5" text-anchor="start" fill="#000">настроены переменные и термы</text>
+<line x1="365.0" y1="650.0" x2="365.0" y2="710.0" stroke="#000" stroke-width="1.1" marker-end="url(#arr)"/>
+<rect x="373.0" y="663.8" width="102.0" height="10.6" fill="#fff"/>
+<text x="373.0" y="672.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9.5" text-anchor="start" fill="#000">вывод по базе правил</text>
+<line x1="480.0" y1="745.0" x2="640.0" y2="745.0" stroke="#000" stroke-width="1.1" marker-end="url(#arr)"/>
+<rect x="518.6" y="728.8" width="82.8" height="10.6" fill="#fff"/>
+<text x="560.0" y="737.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9.5" text-anchor="middle" fill="#000">темы ранжированы</text>
+<line x1="755.0" y1="780.0" x2="755.0" y2="840.0" stroke="#000" stroke-width="1.1" marker-end="url(#arr)"/>
+<rect x="763.0" y="793.8" width="87.6" height="10.6" fill="#fff"/>
+<text x="763.0" y="802.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9.5" text-anchor="start" fill="#000">передан платформе</text>
+<line x1="870.0" y1="875.0" x2="1000.0" y2="875.0" stroke="#000" stroke-width="1.1" marker-end="url(#arr)"/>
+<rect x="891.2" y="858.8" width="87.6" height="10.6" fill="#fff"/>
+<text x="935.0" y="867.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9.5" text-anchor="middle" fill="#000">истечение периода</text>
+<polyline points="1115.0,910.0 1115.0,940.0 1236.0,940.0" fill="none" stroke="#000" stroke-width="1.1" marker-end="url(#arr)"/>
+<circle cx="1250" cy="940" r="13" fill="none" stroke="#000" stroke-width="1.2"/><circle cx="1250" cy="940" r="8" fill="#000"/>
+</svg>

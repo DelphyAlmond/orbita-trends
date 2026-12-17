@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" viewBox="0 0 1400 620">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><marker id="open" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#000" stroke-width="1.2"/></marker><marker id="tri" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff" stroke="#000" stroke-width="1.1"/></marker><marker id="dia" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,5 L5,0 L10,5 L5,10 z" fill="#fff" stroke="#000" stroke-width="1.1"/></marker><marker id="dot" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6"><circle cx="5" cy="5" r="4" fill="#000"/></marker></defs>
+<rect width="1400" height="620" fill="#fff"/>
+<rect x="60.0" y="60.0" width="300.0" height="180.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<path d="M74.0,80.0 L74.0,66.0 L122.0,66.0 L122.0,80.0" fill="none" stroke="#000" stroke-width="1.1"/>
+<line x1="74.0" y1="71.0" x2="122.0" y2="71.0" stroke="#000" stroke-width="0.9"/>
+<text x="80.0" y="76.0" font-family="Times New Roman, Liberation Serif, serif" font-size="7.5" text-anchor="start" fill="#000">«device»</text>
+<text x="210.0" y="165.6" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">Браузер читателя и админ-панели</text>
+<rect x="60.0" y="400.0" width="300.0" height="170.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<path d="M74.0,420.0 L74.0,406.0 L122.0,406.0 L122.0,420.0" fill="none" stroke="#000" stroke-width="1.1"/>
+<line x1="74.0" y1="411.0" x2="122.0" y2="411.0" stroke="#000" stroke-width="0.9"/>
+<text x="80.0" y="416.0" font-family="Times New Roman, Liberation Serif, serif" font-size="7.5" text-anchor="start" fill="#000">«device»</text>
+<text x="210.0" y="500.6" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">Платформа блога Nginx + FastAPI</text>
+<rect x="520.0" y="340.0" width="360.0" height="230.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<path d="M534.0,360.0 L534.0,346.0 L582.0,346.0 L582.0,360.0" fill="none" stroke="#000" stroke-width="1.1"/>
+<line x1="534.0" y1="351.0" x2="582.0" y2="351.0" stroke="#000" stroke-width="0.9"/>
+<text x="540.0" y="356.0" font-family="Times New Roman, Liberation Serif, serif" font-size="7.5" text-anchor="start" fill="#000">«device»</text>
+<text x="700.0" y="388.9" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">Сервер модуля Ubuntu 22.04 LTS, 8 ядер, 16 ГБ ОЗУ</text>
+<rect x="550.0" y="460.0" width="300.0" height="62.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="700.0" y="494.1" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">artifact: app.tar.gz (FastAPI + Uvicorn)</text>
+<text x="700.0" y="540.0" font-family="Times New Roman, Liberation Serif, serif" font-size="8.5" font-style="italic" text-anchor="middle" fill="#000">«execution environment»</text>
+<rect x="1000.0" y="340.0" width="340.0" height="230.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<path d="M1014.0,360.0 L1014.0,346.0 L1062.0,346.0 L1062.0,360.0" fill="none" stroke="#000" stroke-width="1.1"/>
+<line x1="1014.0" y1="351.0" x2="1062.0" y2="351.0" stroke="#000" stroke-width="0.9"/>
+<text x="1020.0" y="356.0" font-family="Times New Roman, Liberation Serif, serif" font-size="7.5" text-anchor="start" fill="#000">«device»</text>
+<text x="1170.0" y="470.6" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">Сервис расчёта scikit-learn, scikit-fuzzy</text>
+<rect x="520.0" y="60.0" width="360.0" height="170.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<path d="M534.0,80.0 L534.0,66.0 L582.0,66.0 L582.0,80.0" fill="none" stroke="#000" stroke-width="1.1"/>
+<line x1="534.0" y1="71.0" x2="582.0" y2="71.0" stroke="#000" stroke-width="0.9"/>
+<text x="540.0" y="76.0" font-family="Times New Roman, Liberation Serif, serif" font-size="7.5" text-anchor="start" fill="#000">«device»</text>
+<text x="700.0" y="108.9" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">Сервер БД PostgreSQL 16</text>
+<rect x="550.0" y="155.0" width="300.0" height="55.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<text x="700.0" y="185.6" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">artifact: schema.sql (Liquibase-миграции)</text>
+<rect x="1000.0" y="60.0" width="340.0" height="170.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.1"/>
+<path d="M1014.0,80.0 L1014.0,66.0 L1062.0,66.0 L1062.0,80.0" fill="none" stroke="#000" stroke-width="1.1"/>
+<line x1="1014.0" y1="71.0" x2="1062.0" y2="71.0" stroke="#000" stroke-width="0.9"/>
+<text x="1020.0" y="76.0" font-family="Times New Roman, Liberation Serif, serif" font-size="7.5" text-anchor="start" fill="#000">«device»</text>
+<text x="1170.0" y="160.6" font-family="Times New Roman, Liberation Serif, serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000">Хранилище публикаций история чтений и лайков</text>
+<line x1="140.0" y1="240.0" x2="140.0" y2="400.0" stroke="#000" stroke-width="1.1" marker-end="url(#open)"/>
+<text x="148.0" y="320.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">HTTPS</text>
+<line x1="360.0" y1="485.0" x2="520.0" y2="455.0" stroke="#000" stroke-width="1.1" marker-end="url(#open)"/>
+<text x="440.0" y="462.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">REST/JSON</text>
+<line x1="600.0" y1="340.0" x2="600.0" y2="230.0" stroke="#000" stroke-width="1.1" marker-end="url(#open)"/>
+<text x="608.0" y="285.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="start" fill="#000">JDBC / TCP 5432</text>
+<line x1="880.0" y1="455.0" x2="1000.0" y2="455.0" stroke="#000" stroke-width="1.1" marker-end="url(#open)"/>
+<text x="940.0" y="447.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">gRPC</text>
+<polyline points="1060.0,230.0 1060.0,300.0 820.0,300.0 820.0,340.0" fill="none" stroke="#000" stroke-width="1.1" marker-end="url(#open)"/>
+<text x="940.0" y="292.0" font-family="Times New Roman, Liberation Serif, serif" font-size="9" text-anchor="middle" fill="#000">JDBC / read-only</text>
+</svg>
