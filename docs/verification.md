@@ -92,7 +92,74 @@ F3 (0.176, 18.5). Пользователь 3 (другой профиль акт
 - PDF: открыт через PyMuPDF, 2 страницы, текст на кириллице извлекается и
   отображается корректно; таблицы не обрезаны.
 
-## 5. Артефакты
+## 5. Демонстрация зависимости от данных БД Orbita
+
+Проверено 21.12.2026 на текущей `orbita_course_work/backend/orbita.db`
+(2 пользователя, 6 публикаций, 3 лайка, 1 закладка, 2 комментария).
+
+### 5.1. Только реальные данные
+
+```bash
+rm -f data/real_only.db*
+DATABASE_URL=sqlite:///./data/real_only.db \
+ORBITA_DB_PATH=../orbita_course_work/backend/orbita.db \
+.venv/Scripts/python.exe scripts/import_orbita.py --with-activity
+```
+
+Вывод: `users_added=2`, `posts_added=6`, `activity: added=6, skipped=0`
+(3 события `like`, 3 — `view`: закладка и комментарии). При расчёте профиля
+пользователя 2:
+
+- корпус — 3 публикации;
+- результат — `insufficient_data`, `sufficient=false`,
+  причина «В корпусе 3 публикаций, для устойчивого профиля требуется не менее 30».
+
+Это показывает, что сервис читает реальные публикации и реакции из `orbita.db`, не
+подменяет их и честно отказывается строить профиль при нехватке корпуса.
+
+### 5.2. Полный цикл с реальными реакциями
+
+```bash
+rm -f data/trends_demo.db*
+DATABASE_URL=sqlite:///./data/trends_demo.db \
+ORBITA_DB_PATH=../orbita_course_work/backend/orbita.db \
+.venv/Scripts/python.exe scripts/seed_demo.py --reset --with-activity
+```
+
+Контрольный вывод:
+
+```text
+orbita import: {'users_added': 2, 'posts_added': 6, ...}
+seeded: users=3, demo_posts=64, orbita_posts=6, activity_events=225, total_posts=70
+orbita activity: added=6 (likes/bookmarks/comments)
+user 2: events=126, distinct_posts=54
+```
+
+После seed профиль пользователя 2 готов: 8 тем, 3 фактора, 54 публикации в
+корпусе; за счёт реальных дат активности объяснённая дисперсия равна 0.7331
+(в базовом seed без реальных реакций — 0.772). Это количественное подтверждение
+зависимости расчёта от сохранённых в БД лайков, закладок и комментариев.
+
+### 5.3. Новый лайк в БД меняет профиль
+
+Чтобы не менять реальную базу блога, действия выполняются на её копии:
+
+```bash
+cp ../orbita_course_work/backend/orbita.db data/orbita_demo.db
+sqlite3 data/orbita_demo.db \
+  "INSERT INTO likes(user_id, post_id, created_at) VALUES (2, 4, '2026-12-21 12:00:00');"
+DATABASE_URL=sqlite:///./data/trends_demo.db \
+  .venv/Scripts/python.exe scripts/import_orbita.py \
+  --orbita-db data/orbita_demo.db --with-activity
+```
+
+Импорт печатает `activity: added=1, skipped=6`; `import_orbita.py` читает `likes`
+в режиме `mode=ro` и создаёт событие `like` (вес 2.2 против 1.0 у `view`).
+Следующий `GET /api/v1/profile/2` определяет, что профиль устарел из-за нового
+события, возвращает `202` и пересчитывает профиль фоновой задачей; меняются
+отпечаток корпуса и метрики профиля.
+
+## 6. Артефакты
 
 | Файл | Содержимое |
 |---|---|

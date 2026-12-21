@@ -198,7 +198,7 @@ def _make_post(topic: str, index: int, title: str) -> str:
     )
 
 
-def seed(reset: bool = False, include_orbita: bool = True) -> None:
+def seed(reset: bool = False, include_orbita: bool = True, with_activity: bool = False) -> None:
     if reset:
         Base.metadata.drop_all(bind=engine)
     init_db()
@@ -306,6 +306,19 @@ def seed(reset: bool = False, include_orbita: bool = True) -> None:
                     if j in (0, 1, 2):
                         add_event(uid, j + 1, "like", occurred + timedelta(minutes=7))
 
+        # Optionally add the real likes/bookmarks/comments stored in the Orbita DB.
+        # They are read read-only via the same importer used in production-like checks.
+        orbita_activity_added = 0
+        if include_orbita and orbita_added and with_activity and orbita_path.exists():
+            from scripts.import_orbita import _read_activity_from_orbita
+
+            before_events = events
+            for uid, pid, kind, when in _read_activity_from_orbita(orbita_path):
+                if db.get(User, uid) is None or db.get(Post, pid) is None:
+                    continue
+                add_event(uid, pid, kind, when)
+            orbita_activity_added = events - before_events
+
         db.commit()
         for uid in USER_PROFILES:
             n_posts = db.query(Post).count()
@@ -313,6 +326,8 @@ def seed(reset: bool = False, include_orbita: bool = True) -> None:
             f"seeded: users=3, demo_posts={len(TOPICS) * 8}, orbita_posts={orbita_added}, "
             f"activity_events={events}, total_posts={db.query(Post).count()}"
         )
+        if with_activity:
+            print(f"orbita activity: added={orbita_activity_added} (likes/bookmarks/comments)")
         for uid in USER_PROFILES:
             n_events = db.query(ActivityEvent).filter(ActivityEvent.user_id == uid).count()
             n_distinct = db.query(ActivityEvent.post_id).filter(ActivityEvent.user_id == uid).distinct().count()
@@ -326,9 +341,14 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--reset", action="store_true", help="пересоздать таблицы и данные")
     parser.add_argument("--no-orbita", action="store_true", help="не импортировать реальные посты Orbita")
+    parser.add_argument(
+        "--with-activity",
+        action="store_true",
+        help="добавить реальные лайки, закладки и комментарии из БД Orbita",
+    )
     args = parser.parse_args()
     print(f"DATABASE_URL={settings.database_url}")
-    seed(reset=args.reset, include_orbita=not args.no_orbita)
+    seed(reset=args.reset, include_orbita=not args.no_orbita, with_activity=args.with_activity)
 
 
 if __name__ == "__main__":
