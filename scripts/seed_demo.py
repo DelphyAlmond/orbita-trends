@@ -145,7 +145,7 @@ TOPICS = {
 # trend multiplier by week (10 weeks): rising / stable / falling profiles
 USER_PROFILES = {
     2: {
-        "login": "reader",
+        "login": "read8r",
         "role": "reader",
         "trends": {
             "cinema": ("rise", 0.45, 2.2),
@@ -217,7 +217,11 @@ def seed(reset: bool = False, include_orbita: bool = True, with_activity: bool =
             print("orbita import:", result)
 
         # Ensure users exist (Orbita import may already have created ids 1 and 2).
-        for uid, login, role in ((1, "valin3story", "author"), (2, "reader", "reader"), (3, "alina", "reader")):
+        for uid, login, role in (
+            (1, "valin3story", "author"),
+            (2, "read8r", "reader"),
+            (3, "alina", "reader"),
+        ):
             if db.get(User, uid) is None:
                 db.add(User(id=uid, login=login, role=role))
         db.flush()
